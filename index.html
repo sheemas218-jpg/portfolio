@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sheema | Portfolio</title>
+
+  <!-- Bootstrap & Font Awesome -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+
+  <style>
+    :root {
+      --primary: #0a0a0a;
+      --secondary: #ff80ab;
+      --light: #fff;
+      --shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: var(--primary);
+      color: var(--light);
+      scroll-behavior: smooth;
+    }
+
+    /* NAVBAR */
+    nav {
+      background: #111;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 10;
+      box-shadow: var(--shadow);
+    }
+
+    nav .container {
+      display: flex;
+      align-items: center;
+    }
+
+    nav .navbar-brand {
+      color: var(--secondary);
+      font-weight: 700;
+      font-size: 1.5rem;
+    }
+
+    nav .navbar-nav .nav-link {
+      color: #fff;
+      margin-left: 15px;
+      transition: 0.3s;
+    }
+
+    nav .navbar-nav .nav-link:hover {
+      color: var(--secondary);
+      transform: scale(1.1);
+    }
+
+    /* HERO */
+    #hero {
+      text-align: center;
+      padding: 120px 20px;
+      background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://i.pinimg.com/736x/0e/05/90/0e05905b06375a5efbf89243801f56b0.jpg') center/cover no-repeat;
+    }
+
+
+    #hero img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 4px solid var(--secondary);
+      margin-bottom: 20px;
+      object-fit: cover;
+    }
+
+    .wave-text {
+      font-size: 3rem;
+      font-weight: bold;
+      display: inline-block;
+      color: var(--secondary);
+      text-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+      margin-bottom: 15px;
+    }
+
+    .wave-text span {
+      display: inline-block;
+      animation: wave 1.5s ease-in-out infinite;
+    }
+
+    .wave-text span:nth-child(n) {
+      animation-delay: calc(0.1s * var(--i));
+    }
+
+    @keyframes wave {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    .hero-subtitle {
+      color: var(--light);
+      font-size: 1.2rem;
+      margin-top: 10px;
+      font-weight: 500;
+      text-shadow: 0 0 5px #f1ebeb80;
+    }
+
+    .cursor {
+      display: inline-block;
+      background-color: var(--light);
+      margin-left: 2px;
+      width: 2px;
+      animation: blink 0.7s infinite;
+    }
+
+    @keyframes blink {
+
+      0%,
+      50%,
+      100% {
+        opacity: 1;
+      }
+
+      25%,
+      75% {
+        opacity: 0;
+      }
+    }
+/* Wave animation for hero name */
+.wave-text span {
+  display: inline-block;
+  animation: wave 1.5s ease-in-out infinite;
+}
+
+/* Add delay for each letter for the wave effect */
+.wave-text span:nth-child(1)  { animation-delay: 0s; }
+.wave-text span:nth-child(2)  { animation-delay: 0.1s; }
+.wave-text span:nth-child(3)  { animation-delay: 0.2s; }
+.wave-text span:nth-child(4)  { animation-delay: 0.3s; }
+.wave-text span:nth-child(5)  { animation-delay: 0.4s; }
+.wave-text span:nth-child(6)  { animation-delay: 0.5s; }
+.wave-text span:nth-child(7)  { animation-delay: 0.6s; }
+.wave-text span:nth-child(8)  { animation-delay: 0.7s; }
+.wave-text span:nth-child(9)  { animation-delay: 0.8s; }
+.wave-text span:nth-child(10) { animation-delay: 0.9s; }
+.wave-text span:nth-child(11) { animation-delay: 1s; }
+.wave-text span:nth-child(12) { animation-delay: 1.1s; }
+.wave-text span:nth-child(13) { animation-delay: 1.2s; }
+.wave-text span:nth-child(14) { animation-delay: 1.3s; }
+
+@keyframes wave {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-8px); }
+}
+
+/* Optional styling */
+.wave-text {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #ff4081;
+  text-align: center;
+  margin-top: 20px;
+}
+
+
+
+
+    /* ABOUT */
+    #about {
+      padding: 80px 20px;
+      /* Aesthetic Dark Contrast Color */
+      background: hwb(0 8% 92%);
+      text-align: center;
+    }
+
+    #about h2 {
+      /* Uses the original pink secondary color but with a glow */
+      color: var(--secondary);
+      margin-bottom: 20px;
+      font-size: 2.5rem;
+      text-shadow: 0 0 5px rgba(255, 128, 171, 0.5);
+      /* Subtle pink glow */
+    }
+
+    #about img {
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      /* Enhanced Shadow with Pink Glow */
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), 0 0 20px var(--secondary);
+      transition: transform 0.6s ease, box-shadow 0.6s ease;
+      /* Enable 3D space for the tilt effect */
+      perspective: 1000px;
+      transform-style: preserve-3d;
+      border: 3px solid var(--secondary);
+      /* Highlight border */
+    }
+
+    #about img:hover {
+      /* 3D Tilt Effect on Hover */
+      transform: rotateY(5deg) rotateX(2deg) scale(1.05);
+      /* Deeper, more colorful shadow on hover */
+      box-shadow: 0 15px 40px rgba(255, 128, 171, 0.7), 0 0 30px var(--secondary);
+    }
+
+    #about p {
+      color: #ccc;
+      /* Kept close to original light text color */
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.6;
+      transition: color 0.4s;
+    }
+
+    #about p:hover {
+      color: var(--light);
+      /* Text brightens on hover */
+    }
+
+
+    /* EDUCATION */
+    .section-title h2 {
+      margin-top: 3px;
+      margin-bottom: -1rem;
+      font-weight: 500;
+      line-height: 1.3rem;
+      color: black;
+      text-align: center;
+    }
+
+    #education {
+      background-color: lab(74.07% 18.99 -0.72);
+    }
+
+
+    .education-card {
+      background: #181414;
+      border-radius: 15px;
+      padding: 20px;
+      margin-bottom: 50px;
+      margin-top: 60px;
+      /* box-shadow: 0px 0px 15px 5px pink; */
+      position: relative;
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+
+    .education-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 5px;
+      height: 100%;
+      background: lch(40.93% 68.03 358.43);
+    }
+
+    .education-card:hover {
+      transform: translateX(10px);
+      box-shadow: 0px 0px 15px 10px #af487c;
+      ;
+    }
+
+    .education-card h4 {
+      color: hsl(0, 10%, 90%);
+      margin-bottom: 10px;
+    }
+
+    .education-card .period {
+      color: hwb(0 89% 8%);
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    /* SKILLS */
+    #skills {
+      padding: 80px 20px;
+      background: #0d0d0d;
+      text-align: center;
+    }
+
+    #skills h1 {
+      color: var(--secondary);
+      margin-bottom: 40px;
+      font-size: 2.5rem;
+      /* Glow effect for the title */
+      text-shadow: 0 0 5px var(--secondary), 0 0 10px rgba(255, 128, 171, 0.5);
+    }
+
+    .skill-tags {
+      /* No display: flex; here */
+      text-align: center;
+      /* Centers the inline-block elements */
+      max-width: 900px;
+      margin: 0 auto;
+
+      overflow: hidden;
+    }
+
+    .skill-tag {
+      /* Key change: use inline-block for side-by-side layout */
+      display: inline-block;
+
+      background: #1a1a1a;
+      color: var(--light);
+      padding: 10px 20px;
+      margin: 7.5px;
+      /* Replaces the 'gap' from flex */
+      border-radius: 25px;
+      font-weight: 500;
+      font-size: 1.1rem;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: all 0.3s ease-in-out;
+      position: relative;
+      overflow: hidden;
+      transform: translateZ(0);
+    }
+
+    .skill-tag:hover {
+      transform: translateY(-5px) scale(1.05);
+      background: var(--secondary);
+      color: var(--primary);
+      border-color: #fff;
+      box-shadow: 0 5px 15px rgba(255, 128, 171, 0.8);
+     
+    }
+
+    /* Effect: Skill Level Fade-In (Tooltip-like effect) */
+    .skill-tag::after {
+      content: attr(data-level);
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.85);
+      color: #fff;
+      line-height: 42px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      opacity: 0;
+      transform: scale(0.5);
+      transition: transform 0.4s ease-out, opacity 0.4s ease-out;
+      border-radius: 25px;
+      pointer-events: none;
+    }
+
+    .skill-tag:hover::after {
+      opacity: 1;
+      transform: scale(1);
+      /* Expands to full size on hover */
+    }
+
+
+
+    /* PROJECTS */
+    #projects {
+      padding: 80px 20px;
+      background: hsl(312, 100%, 87%);
+      text-align: center;
+    }
+
+    #projects h2 {
+      color: black;
+      margin-bottom: 40px;
+    }
+
+    .project-card {
+      background: #222;
+      border-radius: 15px;
+      overflow: hidden;
+      padding: 10px;
+      box-shadow: var(--shadow);
+      transition: 0.4s;
+      margin-bottom: 30px;
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 320px;
+      border: 3px solid var(--light);
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 10px;
+
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 15px 20px hsla(305, 80%, 12%, 0.302);
+    }
+
+    .btn-custom {
+      background: var(--secondary);
+      color: var(--primary);
+      padding: 5px 40px;
+      border-radius: 20px;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 10px;
+    }
+
+    .btn-custom:hover {
+      background: var(--primary);
+      color: var(--secondary);
+      box-shadow: 0 0 15px var(--secondary);
+    }
+
+    /* CERTIFICATES */
+    .cert-card {
+      background: #222;
+      display: inline-block;
+      margin: 20px;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+      transition: transform 0.4s, box-shadow 0.4s, filter 0.4s;
+      perspective: 1000px;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+      /* Ensure card content is above ::before */
+    }
+
+    #certificates h2 {
+      text-align: center;
+      color: hsl(331, 33%, 67%);
+    }
+    .container {
+      text-align: center;
+      padding-bottom: 10px;
+      color: hsl(330, 46%, 68%);
+      padding-top: 5px;
+
+    }
+
+    .cert-card img {
+      width: 250px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: transform 0.5s ease, filter 0.5s ease;
+      position: relative;
+      z-index: 2;
+      /* Above the glow */
+    }
+
+    .cert-card a {
+      display: inline-block;
+      margin-top: 10px;
+      margin-left: 33px;
+      padding: 8px 15px;
+      background: #ff4081;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      z-index: 2;
+      /* Ensure button is clickable */
+      position: relative;
+      transition: 0.3s;
+    }
+
+    .cert-card a:hover {
+      background: #ff79a9;
+    }
+
+    /* Glow border */
+    .cert-card::before {
+      content: '';
+      position: absolute;
+      top: -2px;
+      left: -2px;
+      right: -2px;
+      bottom: -2px;
+      border-radius: 12px;
+      background: linear-gradient(45deg, #ff8, #f0f, #8ff, #f08);
+      z-index: 0;
+      /* Below card content */
+      filter: blur(10px);
+      opacity: 0;
+      transition: opacity 0.4s;
+    }
+
+    .cert-card:hover::before {
+      opacity: 1;
+    }
+
+    /* Hover effects */
+    .cert-card:hover {
+      transform: rotateY(10deg) rotateX(5deg) scale(1.08);
+      box-shadow: 0 15px 30px rgba(255, 128, 171, 0.5);
+    }
+
+    .cert-card:hover img {
+      transform: scale(1.1);
+      filter: brightness(1.2);
+    }
+
+
+    /* testmoinal */
+#testimonials {
+  padding: 80px 20px;
+  background: hsl(312, 100%, 87%);
+  text-align: center;
+  position: relative;
+  min-height: 500px; /* ensures space for one testimonial */
+}
+
+#testimonials h2 {
+  color: black;
+  margin-bottom: 40px;
+}
+
+.testimonial {
+  background: #222;
+  padding: 30px 30px 40px 30px; /* increased top and bottom padding */
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+  max-width: 500px;
+  width: 80%; /* adjusted width for better fit */
+  margin-top: 10px;
+  opacity: 0;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: fadeTestimonial 25s infinite;
+  text-align: center;
+}
+
+.testimonial img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 20px; /* increased spacing below image */
+  border: 3px solid var(--secondary); /* optional, for emphasis */
+}
+
+.testimonial p {
+  margin-bottom: 10px; /* spacing before the name */
+}
+
+.testimonial h6 {
+  margin-top: 0;
+  color: var(--secondary);
+  font-weight: 500;
+}
+
+/* Animation delays for each testimonial */
+.testimonial:nth-child(1) { animation-delay: 2s; }
+.testimonial:nth-child(2) { animation-delay: 6s; }
+.testimonial:nth-child(3) { animation-delay: 10s; }
+.testimonial:nth-child(4) { animation-delay: 15s; }
+.testimonial:nth-child(5) { animation-delay: 19s; }
+
+@keyframes fadeTestimonial {
+  0% { opacity: 0; transform: translateX(-50%) scale(0.8); }
+  10% { opacity: 1; transform: translateX(-50%) scale(1); }
+  20% { opacity: 1; transform: translateX(-50%) scale(1); }
+  30% { opacity: 0; transform: translateX(-50%) scale(0.8); }
+  100% { opacity: 0; transform: translateX(-50%) scale(0.8); }
+}
+
+    /* contact */
+
+    .contact-form .form-control {
+      background: hwb(334 91% 7%);
+      /* Darker background for input fields */
+      border: 1px solid #333;
+      color: hsl(318, 100%, 62%);
+      padding: 15px;
+      border-radius: 8px;
+      transition: all 0.3s;
+    }
+
+    .contact-form .form-control:focus {
+      background: #2a2a2a;
+      border-color: var(--secondary);
+      /* Pink focus border */
+      box-shadow: 0 0 5px rgba(255, 128, 171, 0.7);
+
+    }
+
+    .contact-form textarea.form-control {
+      resize: vertical;
+    }
+
+    /* Adjust the general btn-custom style for the large contact button */
+    #contact .btn-custom {
+      font-weight: bold;
+      letter-spacing: 1px;
+
+    }
+
+    #contact .contact-info a {
+      color: var(--secondary);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    #contact .contact-info a:hover {
+      color: pink;
+      text-decoration: underline;
+    }
+
+    #contact .contact-info p {
+      margin-bottom: 5px;
+    }
+
+    footer i.fa-envelope {
+      color: #ff6ea0;
+      /* light pink */
+    }
+
+    .social-icons a:last-child i {
+      color: #ff6ea0;
+      /* pink */
+    }
+
+    .social-icons a:last-child i:hover {
+      color: #ff8dbd;
+    }
+
+    .social-icons a {
+      color: #ff6ea0;
+      /* default blue for icons */
+      margin: 0 10px;
+      font-size: 24px;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #ff6ea0;
+      /* pink hover for all */
+    }
+
+    /* Make the last (email) icon pink by default */
+    .social-icons a:last-child i {
+      color: #ff6ea0;
+    }
+footer {
+  text-align: center;
+  padding: 25px 0;
+  background: #0d0d0d;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.social-icons a {
+  color: #ff6ea0;
+  margin: 0 10px;
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ff99c8;
+}
+
+
+
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0d0d0d;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+
+  </style>
+</head>
+   
+<body>
+  <!-- nav bar section -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Sheema</a>
+      <!-- Toggler for mobile -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certificates">Certificates</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Bootstrap JS at the end of body -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  </nav>
+  <section id="hero">
+    <img src="hijab img.jpg" alt="Profile">
+    <h1 class="wave-text">
+    <span>H</span><span>i</span><span>,</span><span> </span>
+    <span>I</span><span>'</span><span>m</span><span> </span>
+    <span>S</span><span>h</span><span>e</span><span>e</span><span>m</span><span>a</span>
+  </h1>
+</section>
+
+
+  <!-- About Section -->
+
+  <section id="about" class="about-glow-section">
+    <img src="df422ec71491d08562f80d87440f6fc0.jpg" alt="About Me">
+    <h2>About Me</h2>
+    <p>Hello! I’m <strong>Miss Sheema</strong>, To build a successful and independent career where I can apply my
+      knowledge of English literature, creativity, and computer skills to contribute effectively to an organization’s
+      growth. I aim to gain practical experience, enhance my professional skills, and continuously learn new
+      technologies such as web development. My goal is to evolve into a confident and capable individual who can take
+      initiative, handle responsibilities, and make a positive impact in any work environment.</p>
+    <div>
+      <a href="SHEEMA resume.pdf" download class="btn-custom">Download Resume</a>
+    </div>
+
+  </section>
+
+
+  <!-- Education Section -->
+
+  <section id="education" class="section section-bg p-4">
+    <div class="container">
+      <div class="section-title">
+        <h2>Education</h2>
+      </div>
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="education-card">
+            <h4>Mazhar-uloom women coaching center</h4>
+            <div class="period">2022 - 2025</div>
+            <p>University Of Madras</p>
+            <p>BA English literature</p>
+            <p>Persuing degree with focus on communication and writing skills
+              Active member of college literary club </p>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="education-card">
+            <h4>Higher Secondary Education</h4>
+            <div class="period">2020-2022(HSSLC)</div>
+            <p>Habibia Oriental arabic girls hr sec school</p>
+            <p>Completed schooling with a passion for learning and creativity.
+            </p>
+            <P> Built Strong Communication And Teamwork Skills Through School Project</P>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="education-card">
+            <h4>Higher Secondary Education</h4>
+            <div class="period">2019-2020(SSLC)</div>
+            <p>Habibia Oriental arabic girls hr sec school</p>
+            <p>Successfully Completed SSLC with Consistent Academi Performence Across All Subjects.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="education-card">
+            <h4>Diploma In Computer Application</h4>
+            <div class="period">2025</div>
+            <p>Jawa Computer Center</p>
+            <p>Completed Diploma In Computer Application with practical knowledge of MS office( MS WORD,EXCEL
+              POWERPOINT,ACCESS)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Skills Section -->
+
+  <section id="skills">
+    <h1>My Skills 💡</h1>
+    <div class="container text-center">
+      <div class="skill-tags">
+        <span class="skill-tag" data-level="Expert">Photoshop</span>
+        <span class="skill-tag" data-level="Advanced">Illustrator</span>
+        <span class="skill-tag" data-level="Advanced">Figma</span>
+        <span class="skill-tag" data-level="Expert">HTML & CSS</span>
+        <span class="skill-tag" data-level="Intermediate">Bootstrap</span>
+        <span class="skill-tag" data-level="Advanced">Canva</span>
+        <span class="skill-tag" data-level="Intermediate">JavaScript</span>
+        <span class="skill-tag" data-level="Intermediate">React</span>
+        <span class="skill-tag" data-level="Beginner">UI/UX Design</span>
+        <span class="skill-tag" data-level="Advanced">Wireframing</span>
+        <span class="skill-tag" data-level="Expert">Logo Design</span>
+        <span class="skill-tag" data-level="Intermediate">SEO Basics</span>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="row g-4">
+      <div class="col-md-3">
+        <div class="project-card"><img src="sign up.jpg">
+          <h5>Log In Page</h5>
+          <p>sing up and sign in.</p><a href="https://warm-griffin-12fbe1.netlify.app/" target="_blank" class="btn-custom">View</a>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="project-card"><img src="https://i.pinimg.com/736x/b6/ae/b0/b6aeb0f4bbc4666abd1da3feb34a8db3.jpg">
+          <h5>Masjid</h5>
+          <p>Inspired by faith, crafted with love.</p><a href="#" target="_blank" class="btn-custom">View</a>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="project-card"><img src="https://i.pinimg.com/736x/48/f9/ae/48f9ae5871b1a49f734d6da12e593cd8.jpg">
+          <h5>Choco caramel </h5>
+          <p>Caramel dreams dipped in chocolate!</p><a href="#" target="_blank" class="btn-custom">View</a>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="project-card"><img src="https://i.pinimg.com/736x/05/20/1f/05201f517d2df6d0936ba890f9728147.jpg">
+          <h5>Fashion design.</h5>
+          <p>Wear your dreams,design your vibe!.</p><a href="#" target="_blank" class="btn-custom">View</a>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="project-card"><img src="https://i.pinimg.com/736x/ad/7a/fb/ad7afbf43cdd782e42065a21832d25d2.jpg">
+          <h5>Coffee</h5>
+          <p>Refresh your day with every sip!.</p><a href="#" target="_blank" class="btn-custom">View</a>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="project-card"><img src="https://i.pinimg.com/736x/7f/f2/9e/7ff29e97a20bc21cab0cefe17e27841e.jpg">
+          <h5>Burger</h5>
+          <p>built to satisfy every bite!.</p><a href="#"  target="_blank" class="btn-custom">View</a>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="project-card"><img src="https://i.pinimg.com/736x/d8/25/d1/d825d1b89c90bfc78519eb0b74582ec1.jpg">
+          <h5>Shoes</h5>
+          <p>Step into style,walk with confidence!.</p><a href="#"  target="_blank" class="btn-custom">View</a>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="project-card"><img src="https://i.pinimg.com/1200x/5c/1c/57/5c1c5733045adf47623f607374b79593.jpg">
+          <h5>Jewellery</h5>
+          <p>jewellery that defines your style!.</p><a href="#" target="_blank" class="btn-custom">View</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates Section -->
+  <section class="p-4" id="certificates">
+    <h2>Certificates</h2>
+    <div class="cert-card"><img src="chat-gpt.jpg"><a
+        href="https://courses.analyticsvidhya.com/certificates/3trngskvjx" target="_blank">Verify</a></div>
+    <div class="cert-card"><img src="n8n.jpg"><a
+        href="https://courses.analyticsvidhya.com/certificates/wjcaidqvys" target="_blank">Verify</a></div>
+    <div class="cert-card"><img src="vibe-coding.webp"><a
+        href="https://courses.analyticsvidhya.com/certificates/sjuqq3n07k" target="_blank">Verify</a></div>
+    <div class="cert-card"><img src="deepseek.jpg"><a
+        href="https://courses.analyticsvidhya.com/certificates/h4ucwtblpt" target="_blank">Verify</a></div>
+    <div class="cert-card"><img src="rag.png"><a
+        href="https://courses.analyticsvidhya.com/certificates/knfj8lcppw" target="_blank">Verify</a></div>
+    <div class="cert-card"><img src="excel.jpg"><a
+        href="https://courses.analyticsvidhya.com/certificates/kuuwbptbtg" target="_blank">Verify</a></div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials">
+    <h2>Testimonials</h2>
+    <div class="testimonial-container">
+      <div class="testimonial"><img src="https://i.pinimg.com/1200x/aa/a4/de/aaa4de3f004fe767e3394086747365f6.jpg">
+        <p>"sheema build our website exactly how we wanted-clean nd fast!"</p>
+        <h6>- Tasleema (UI/UX Developer)</h6>
+      </div>
+      <div class="testimonial"><img src="https://i.pinimg.com/1200x/89/ce/1c/89ce1cac0bfcaf83c0c1ce7fb0bb7e0a.jpg">
+        <p>"sheema turned my idea into a stunning website!"</p>
+        <h6>- Faiza (Frontend developer)</h6>
+      </div>
+      <div class="testimonial"><img src="https://i.pinimg.com/736x/bf/0b/4b/bf0b4b142396edf3f28eceee8338513d.jpg">
+        <p>"She made my website user-friendly and beautiful!"</p>
+        <h6>- Zubiya (Backend Developer)</h6>
+      </div>
+      <div class="testimonial"><img src="https://i.pinimg.com/736x/3f/2b/c4/3f2bc47be612e9453fa5bdc817660a45.jpg">
+        <p>"Amazing work-highly recommend for web projects!"</p>
+        <h6>- Zuha(Digital marketing)</h6>
+      </div>
+      <div class="testimonial"><img src="https://i.pinimg.com/736x/94/2b/5d/942b5d9c6a7584c6067edeca53a2c1e4.jpg">
+        <p>"Very professionaland creative developer!"</p>
+        <h6>- Ashika(Dot Net)</h6>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="p-5">
+    <div class="container">
+      <h2>Get In Touch </h2>
+      <p class="lead">Have a project in mind, a question, or just want to say hi? I'd love to hear from you!</p>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <form class="contact-form">
+            <div class="mb-3">
+              <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control" id="email" placeholder="Your Email" required>
+            </div>
+            <div class="mb-3">
+              <input type="text" class="form-control" id="subject" placeholder="Subject">
+            </div>
+            <div class="mb-4">
+              <textarea class="form-control" id="message" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-custom btn-lg w-100">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Footer Section -->
+<footer>
+  <div class="social-icons">
+    <a href="https://www.linkedin.com/in/sheema-sheema-85b94038a" target="_blank"><i class="fab fa-linkedin"></i></a>
+    <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i></a>
+    <a href="mailto:youremail@example.com"><i class="fa fa-envelope"></i></a>
+  </div>
+  <p>© 2025 Miss Sheema | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
